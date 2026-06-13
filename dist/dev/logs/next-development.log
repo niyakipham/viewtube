@@ -1,6 +1,0 @@
-{"timestamp":"00:20:15.358","source":"Server","level":"ERROR","message":"Error: ENOENT: no such file or directory, stat '/home/niyaki/Downloads/v/dist/dev/cache/webpack/client-development/2.pack.gz'"}
-{"timestamp":"00:20:15.381","source":"Server","level":"ERROR","message":"⨯ \"unhandledRejection:\" Error: ENOENT: no such file or directory, stat '/home/niyaki/Downloads/v/dist/dev/cache/webpack/client-development/2.pack.gz'"}
-{"timestamp":"00:20:15.382","source":"Server","level":"ERROR","message":"⨯ \"unhandledRejection: \" Error: ENOENT: no such file or directory, stat '/home/niyaki/Downloads/v/dist/dev/cache/webpack/client-development/2.pack.gz'"}
-{"timestamp":"00:20:15.383","source":"Server","level":"ERROR","message":"Error: ENOENT: no such file or directory, stat '/home/niyaki/Downloads/v/dist/dev/cache/webpack/client-development/4.pack.gz'"}
-{"timestamp":"00:20:15.384","source":"Server","level":"ERROR","message":"⨯ \"unhandledRejection:\" Error: ENOENT: no such file or directory, stat '/home/niyaki/Downloads/v/dist/dev/cache/webpack/client-development/4.pack.gz'"}
-{"timestamp":"00:20:15.384","source":"Server","level":"ERROR","message":"⨯ \"unhandledRejection: \" Error: ENOENT: no such file or directory, stat '/home/niyaki/Downloads/v/dist/dev/cache/webpack/client-development/4.pack.gz'"}
